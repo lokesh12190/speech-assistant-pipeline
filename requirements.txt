@@ -1,0 +1,16 @@
+# OpenAI API Client
+openai>=1.3.0
+
+# Audio Processing Libraries
+sounddevice>=0.4.6
+soundfile>=0.12.1
+
+# Jupyter Notebook (if running in notebook environment)
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Optional: Audio playback alternatives
+# pyaudio>=0.2.13  # Alternative audio library (may require system dependencies)
+
+# Optional: Additional utilities
+# python-dotenv>=1.0.0  # For loading environment variables from .env file
