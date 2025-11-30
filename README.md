@@ -63,7 +63,7 @@ Build an advanced audio processing workflow:
 - Multi-step NLP pipeline
 - Language translation capabilities
 - Customizable target language
-- Complete audio transformation workflow
+- Complete audio transformation workflow.
 
 ## Usage
 
