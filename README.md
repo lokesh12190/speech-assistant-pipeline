@@ -33,7 +33,7 @@ Build a simple voice question-answering system that:
 **Key Features:**
 - Automatic dependency installation
 - Simple pipeline architecture
-- French language support
+- French language supporte
 
 ### Exercise 2: Interactive Voice-Based Assistant
 
